@@ -1,0 +1,4 @@
+
+npx create-expo-app@latest pushup-1000-mobile --template blank
+cd pushup-1000-mobile
+npx expo install expo-notifications @react-native-async-storage/async-storage
